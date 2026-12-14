@@ -1,5 +1,5 @@
 from pathlib import Path
-from Mes_fonctions_python import style , hashe
+from Mes_fonctions_python import style,hashe
 import secrets
 import sys
 
