@@ -1,8 +1,16 @@
 from pathlib import Path
-from Mes_fonctions_python import style,hashe
+from STYLE import style
 import secrets
 import sys
+import hashlib
 
+def hashe(mot: str) -> str:
+
+        if not isinstance(mot , str ):
+
+                raise TypeError("Veuillez entrer uniquement des chaines de caractere svp !")
+
+        return hashlib.sha256(mot.encode('utf-8' , errors="ignore")).hexdigest()
 
 def cookie(numero: int = 15) -> str:
  
@@ -18,7 +26,7 @@ def cookie(numero: int = 15) -> str:
 
 def identification() -> str|None:
 
-    chemin = Path("~/Desktop/Projets python/Identification par mot de passe/nom_pass.txt").expanduser()
+    chemin = Path("C:/Users/user/Desktop/Projets python/identification_mot_de_passe/nom_pass.txt").expanduser()
     
     try:
             
