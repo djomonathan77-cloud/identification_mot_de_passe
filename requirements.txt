@@ -1,4 +1,4 @@
 pathlib
-from Mes_fonctions_python import style , hashe
+from STYLE import style
 secrets
 sys

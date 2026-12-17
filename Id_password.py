@@ -1,7 +1,9 @@
+#!/usr/bin/env python3 
+
+
 from pathlib import Path
 from STYLE import style
 import secrets
-import sys
 import hashlib
 
 def hashe(mot: str) -> str:
@@ -26,7 +28,7 @@ def cookie(numero: int = 15) -> str:
 
 def identification() -> str|None:
 
-    chemin = Path("C:/Users/user/Desktop/Projets python/identification_mot_de_passe/nom_pass.txt").expanduser()
+    chemin = Path("/home/nathan/Bureau/python/identification_mot_de_passe/nom_pass.txt").expanduser()
     
     try:
             
